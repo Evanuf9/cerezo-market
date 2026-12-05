@@ -4,7 +4,8 @@ import catalog from '../../data/catalog.json';
 const featuredProducts = catalog.products.filter((product) => product.featured).slice(0, 8);
 const categories = catalog.categories;
 const brands = catalog.brands;
-const editorialImages = ['/assets/editorial/look-coral.png', '/assets/editorial/rack-pastel.png'];
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const editorialImages = [`${base}assets/editorial/look-coral.png`, `${base}assets/editorial/rack-pastel.png`];
 const formatPrice = (price: number) =>
   new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', maximumFractionDigits: 0 }).format(price);
 ---
@@ -21,7 +22,7 @@ const formatPrice = (price: number) =>
     <div class="demo-bar">Catálogo de demostración · datos ficticios · sin cobros reales</div>
 
     <header class="site-header">
-      <a class="wordmark" href="/" aria-label="Cerezo Market, inicio">cerezo<span>·</span>market</a>
+      <a class="wordmark" href={base} aria-label="Cerezo Market, inicio">cerezo<span>·</span>market</a>
       <nav aria-label="Navegación principal">
         <a href="#novedades">Novedades</a>
         <a href="#categorias">Categorías</a>
@@ -42,7 +43,7 @@ const formatPrice = (price: number) =>
           <a class="button button-dark" href="#novedades">Ver novedades <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-art" role="img" aria-label="Marcador de imagen de una prenda de la colección">
-          <img src="/assets/editorial/hero-cerezo.png" alt="Mujer recorriendo un perchero de prendas en una boutique cálida" />
+          <img src={`${base}assets/editorial/hero-cerezo.png`} alt="Mujer recorriendo un perchero de prendas en una boutique cálida" />
           <span class="art-label">Cerezo / colección demo</span>
         </div>
       </section>
@@ -108,7 +109,7 @@ const formatPrice = (price: number) =>
 
     <footer class="site-footer">
       <div>
-        <a class="wordmark footer-mark" href="/">cerezo<span>·</span>market</a>
+        <a class="wordmark footer-mark" href={base}>cerezo<span>·</span>market</a>
         <p>Una demo cálida para explorar una idea de tienda.</p>
       </div>
       <div class="footer-links">
