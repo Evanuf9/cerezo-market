@@ -1,0 +1,4 @@
+# Primer prompt
+Lee AGENTS.md y todos los documentos de docs/. Ejecuta exclusivamente la fase 0: audita la estructura ya entregada, verifica los tres roles y skills, valida los 25 productos de data/catalog.json y sus referencias, SKU, stock e imágenes. Corrige únicamente inconsistencias documentales o de datos justificadas, sin reemplazar decisiones acordadas. Informa árbol, validaciones, cambios y bloqueos. No instales dependencias, no inicialices Git ni Astro, no implementes interfaz ni conectes servicios. Espera mi autorización para fase 1.
+## Segundo prompt (solo tras revisar fase 0)
+Autorizo fase 1. Inicializa Git y Astro con React, TypeScript estricto y npm. Conserva documentación y catálogo. Instala dependencias mínimas, ejecuta comprobaciones y build, informa resultados y detente antes de fase 2.

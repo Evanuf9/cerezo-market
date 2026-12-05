@@ -1,0 +1,183 @@
+---
+import catalog from '../../data/catalog.json';
+
+const featuredProducts = catalog.products.filter((product) => product.featured).slice(0, 8);
+const categories = catalog.categories;
+const brands = catalog.brands;
+const editorialImages = ['/assets/editorial/look-coral.png', '/assets/editorial/rack-pastel.png'];
+const formatPrice = (price: number) =>
+  new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', maximumFractionDigits: 0 }).format(price);
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Cerezo Market: prendas ficticias de demostración, cálidas y contemporáneas." />
+    <title>Cerezo Market — prendas para todos tus días</title>
+  </head>
+  <body>
+    <div class="demo-bar">Catálogo de demostración · datos ficticios · sin cobros reales</div>
+
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Cerezo Market, inicio">cerezo<span>·</span>market</a>
+      <nav aria-label="Navegación principal">
+        <a href="#novedades">Novedades</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#marcas">Marcas</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="Buscar">⌕</button>
+        <a class="cart-link" href="#catalogo">Bolsa <span>0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Una selección para quedarte</p>
+          <h1 id="hero-title">Vestite de vos.</h1>
+          <p class="hero-lede">Prendas con color, textura y una cuota de alegría para acompañar tus días.</p>
+          <a class="button button-dark" href="#novedades">Ver novedades <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art" role="img" aria-label="Marcador de imagen de una prenda de la colección">
+          <img src="/assets/editorial/hero-cerezo.png" alt="Mujer recorriendo un perchero de prendas en una boutique cálida" />
+          <span class="art-label">Cerezo / colección demo</span>
+        </div>
+      </section>
+
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">Cerezo Market</p>
+        <h2 id="intro-title">Una boutique cercana, femenina y un poquito naïf.</h2>
+        <p>Este catálogo es una maqueta navegable: explorá las prendas, sus talles y su disponibilidad de muestra.</p>
+      </section>
+
+      <section class="section" id="novedades" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Para mirar despacio</p>
+            <h2 id="featured-title">Novedades</h2>
+          </div>
+          <a class="text-link" href="#catalogo">Ver todo <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="product-grid" id="catalogo">
+          {featuredProducts.map((product, index) => (
+            <article class="product-card">
+              <a class="product-image" href={`#${product.slug}`} aria-label={`Ver ${product.name}`}>
+                <img src={editorialImages[index % editorialImages.length]} alt={`Imagen editorial de ${product.name}`} loading="lazy" />
+                {product.variants.every((variant) => variant.stock === 0) && <span class="sold-out">Agotado</span>}
+              </a>
+              <div class="product-meta">
+                <div>
+                  <p class="product-brand">{brands.find((brand) => brand.id === product.brandId)?.name}</p>
+                  <h3>{product.name}</h3>
+                </div>
+                <p class="price">{formatPrice(product.priceARS)}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="category-strip section" id="categorias" aria-labelledby="categories-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Elegí tu próxima historia</p>
+            <h2 id="categories-title">Por categoría</h2>
+          </div>
+        </div>
+        <div class="category-grid">
+          {categories.map((category, index) => (
+            <a class={`category-card category-${index + 1}`} href={`#${category.id}`}>
+              <span>{category.name}</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section class="brand-note section" id="marcas" aria-labelledby="brands-title">
+        <p class="eyebrow">Las elegidas</p>
+        <h2 id="brands-title">Dos miradas, una selección.</h2>
+        <div class="brand-list">
+          {brands.map((brand) => <span>{brand.name}</span>)}
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="wordmark footer-mark" href="/">cerezo<span>·</span>market</a>
+        <p>Una demo cálida para explorar una idea de tienda.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#contacto">Contacto</a>
+        <a href="#envios">Envíos</a>
+        <a href="#cambios">Cambios</a>
+        <a href="#privacidad">Privacidad</a>
+      </div>
+      <p class="footer-demo">Hecho para mirar, probar y conversar.</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) { box-sizing: border-box; }
+  :global(html) { scroll-behavior: smooth; }
+  :global(body) { margin: 0; background: #fff5eb; color: #252321; font-family: Arial, Helvetica, sans-serif; }
+  :global(a) { color: inherit; text-decoration: none; }
+  :global(button) { font: inherit; }
+  .demo-bar { background: #252321; color: #fff5eb; font-size: .72rem; letter-spacing: .08em; padding: .65rem 1rem; text-align: center; text-transform: uppercase; }
+  .site-header { align-items: center; display: grid; gap: 2rem; grid-template-columns: 1fr auto 1fr; padding: 1.4rem clamp(1rem, 4vw, 4rem); }
+  .wordmark { font-family: Georgia, serif; font-size: clamp(1.3rem, 2.4vw, 2rem); letter-spacing: -.06em; }
+  .wordmark span { color: #d957b7; }
+  nav, .header-actions, .footer-links { align-items: center; display: flex; gap: clamp(.8rem, 2vw, 1.8rem); }
+  nav { font-size: .78rem; justify-content: center; letter-spacing: .08em; text-transform: uppercase; }
+  nav a:hover, .footer-links a:hover, .text-link:hover { color: #d957b7; }
+  .header-actions { justify-content: flex-end; font-size: .8rem; }
+  .icon-button { background: none; border: 0; cursor: pointer; font-size: 1.5rem; padding: .25rem; }
+  .cart-link span { background: #d957b7; border-radius: 50%; color: #fff; display: inline-grid; font-size: .65rem; height: 1.25rem; place-items: center; margin-left: .25rem; width: 1.25rem; }
+  .hero { display: grid; grid-template-columns: .9fr 1.1fr; min-height: min(650px, 72vh); }
+  .hero-copy { align-items: flex-start; background: #e98978; display: flex; flex-direction: column; justify-content: center; padding: clamp(2rem, 7vw, 7rem); }
+  .eyebrow { font-size: .72rem; letter-spacing: .14em; margin: 0 0 1rem; text-transform: uppercase; }
+  h1, h2, h3, p { margin-top: 0; }
+  h1 { font-family: Georgia, serif; font-size: clamp(3.8rem, 9vw, 8rem); font-weight: 400; letter-spacing: -.08em; line-height: .84; margin-bottom: 1.5rem; max-width: 7ch; }
+  h2 { font-family: Georgia, serif; font-size: clamp(2rem, 4vw, 4rem); font-weight: 400; letter-spacing: -.07em; line-height: .95; margin-bottom: 1rem; }
+  .hero-lede { font-size: 1rem; line-height: 1.55; max-width: 28rem; }
+  .button { display: inline-flex; gap: 1rem; margin-top: 1rem; padding: 1rem 1.25rem; }
+  .button-dark { background: #252321; color: #fff5eb; }
+  .hero-art { align-items: center; background: #f3b58d; display: flex; justify-content: center; min-height: 20rem; overflow: hidden; position: relative; }
+  .hero-art img { height: 100%; max-width: none; object-fit: cover; opacity: 1; width: 100%; }
+  .art-label { bottom: 1.5rem; font-size: .72rem; left: 1.5rem; letter-spacing: .12em; position: absolute; text-transform: uppercase; }
+  .intro { margin: 0 auto; max-width: 62rem; padding: clamp(5rem, 11vw, 10rem) 1rem; text-align: center; }
+  .intro h2 { margin-left: auto; margin-right: auto; max-width: 13ch; }
+  .intro p:last-child { line-height: 1.6; margin-left: auto; margin-right: auto; max-width: 34rem; }
+  .section { margin: 0 auto; max-width: 1280px; padding: 2rem clamp(1rem, 4vw, 4rem) 6rem; }
+  .section-heading { align-items: end; display: flex; justify-content: space-between; margin-bottom: 2rem; }
+  .text-link { border-bottom: 1px solid currentColor; font-size: .78rem; letter-spacing: .08em; padding-bottom: .35rem; text-transform: uppercase; }
+  .product-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(4, 1fr); }
+  .product-image { aspect-ratio: 4 / 5; background: #f3b58d; display: block; overflow: hidden; position: relative; }
+  .product-image img { height: 100%; object-fit: cover; padding: 18%; transition: transform .35s ease; width: 100%; }
+  .product-image:hover img { transform: scale(1.04); }
+  .sold-out { background: #252321; bottom: .75rem; color: #fff; font-size: .68rem; left: .75rem; padding: .45rem .6rem; position: absolute; text-transform: uppercase; }
+  .product-meta { display: flex; gap: .75rem; justify-content: space-between; padding-top: .8rem; }
+  .product-brand { color: #77706a; font-size: .68rem; letter-spacing: .1em; margin-bottom: .35rem; text-transform: uppercase; }
+  .product-meta h3 { font-family: Georgia, serif; font-size: 1rem; font-weight: 400; margin-bottom: 0; }
+  .price { font-size: .82rem; margin: 1.1rem 0 0; white-space: nowrap; }
+  .category-strip { padding-top: 2rem; }
+  .category-grid { display: grid; gap: .75rem; grid-template-columns: repeat(5, 1fr); }
+  .category-card { align-items: end; aspect-ratio: 1 / 1.15; display: flex; font-family: Georgia, serif; font-size: clamp(1.3rem, 2.5vw, 2.4rem); justify-content: space-between; padding: 1rem; transition: transform .25s ease; }
+  .category-card:hover { transform: translateY(-.35rem); }
+  .category-card span:last-child { font-family: Arial, sans-serif; font-size: 1rem; }
+  .category-1 { background: #d957b7; }.category-2 { background: #e98978; }.category-3 { background: #f3b58d; }.category-4 { background: #d7d4ca; }.category-5 { background: #b7c8c0; }
+  .brand-note { padding-bottom: 8rem; padding-top: 5rem; text-align: center; }
+  .brand-note h2 { margin-left: auto; margin-right: auto; max-width: 12ch; }
+  .brand-list { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+  .brand-list span { border: 1px solid #252321; border-radius: 999px; padding: .75rem 1.2rem; }
+  .site-footer { background: #252321; color: #fff5eb; display: grid; gap: 2rem; grid-template-columns: 1.4fr 1fr 1fr; padding: 3rem clamp(1rem, 4vw, 4rem); }
+  .footer-mark { display: inline-block; margin-bottom: 1rem; }.site-footer p { color: #c9c0b9; font-size: .8rem; line-height: 1.5; max-width: 18rem; }.footer-links { align-items: flex-start; flex-direction: column; font-size: .8rem; }.footer-demo { justify-self: end; }
+  @media (max-width: 800px) { .site-header { grid-template-columns: 1fr auto; }.site-header nav { display: none; }.hero { grid-template-columns: 1fr; }.hero-art { min-height: 23rem; }.product-grid { grid-template-columns: repeat(2, 1fr); }.category-grid { grid-template-columns: repeat(2, 1fr); }.category-5 { grid-column: span 2; }.site-footer { grid-template-columns: 1fr 1fr; }.footer-demo { grid-column: span 2; justify-self: start; } }
+  @media (max-width: 430px) { .header-actions .icon-button { display: none; }.hero-copy { padding: 4rem 1.25rem; }.section-heading { align-items: flex-start; flex-direction: column; gap: 1rem; }.product-grid { gap: 1rem .65rem; }.product-meta { display: block; }.price { margin-top: .5rem; }.site-footer { grid-template-columns: 1fr; }.footer-demo { grid-column: auto; } }
+  @media (prefers-reduced-motion: reduce) { :global(html) { scroll-behavior: auto; }.product-image img, .category-card { transition: none; } }
+</style>

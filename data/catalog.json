@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": "1.0",
+  "currency": "ARS",
+  "isDemo": true,
+  "brands": [
+    {
+      "id": "las-pepas",
+      "name": "Las Pepas"
+    },
+    {
+      "id": "desiderata",
+      "name": "Desiderata"
+    }
+  ],
+  "categories": [
+    {
+      "id": "camisas",
+      "name": "Camisas"
+    },
+    {
+      "id": "pantalones",
+      "name": "Pantalones"
+    },
+    {
+      "id": "vestidos",
+      "name": "Vestidos"
+    },
+    {
+      "id": "remeras",
+      "name": "Remeras"
+    },
+    {
+      "id": "abrigos",
+      "name": "Abrigos"
+    }
+  ],
+  "products": [
+    {
+      "id": "p001",
+      "slug": "camisas-p001",
+      "name": "Camisa Lino (demo)",
+      "brandId": "desiderata",
+      "categoryId": "camisas",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 38700,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p001-s",
+          "sku": "DEMO-001-S",
+          "size": "S",
+          "color": "Negro",
+          "stock": 1
+        },
+        {
+          "id": "p001-m",
+          "sku": "DEMO-001-M",
+          "size": "M",
+          "color": "Negro",
+          "stock": 2
+        },
+        {
+          "id": "p001-l",
+          "sku": "DEMO-001-L",
+          "size": "L",
+          "color": "Negro",
+          "stock": 3
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p002",
+      "slug": "camisas-p002",
+      "name": "Camisa Brisa (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "camisas",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 42400,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p002-s",
+          "sku": "DEMO-002-S",
+          "size": "S",
+          "color": "Coral",
+          "stock": 2
+        },
+        {
+          "id": "p002-m",
+          "sku": "DEMO-002-M",
+          "size": "M",
+          "color": "Coral",
+          "stock": 3
+        },
+        {
+          "id": "p002-l",
+          "sku": "DEMO-002-L",
+          "size": "L",
+          "color": "Coral",
+          "stock": 4
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p003",
+      "slug": "camisas-p003",
+      "name": "Camisa Alba (demo)",
+      "brandId": "desiderata",
+      "categoryId": "camisas",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 46100,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p003-s",
+          "sku": "DEMO-003-S",
+          "size": "S",
+          "color": "Azul",
+          "stock": 3
+        },
+        {
+          "id": "p003-m",
+          "sku": "DEMO-003-M",
+          "size": "M",
+          "color": "Azul",
+          "stock": 4
+        },
+        {
+          "id": "p003-l",
+          "sku": "DEMO-003-L",
+          "size": "L",
+          "color": "Azul",
+          "stock": 0
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p004",
+      "slug": "camisas-p004",
+      "name": "Camisa Jazmín (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "camisas",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 49800,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p004-s",
+          "sku": "DEMO-004-S",
+          "size": "S",
+          "color": "Rosa",
+          "stock": 4
+        },
+        {
+          "id": "p004-m",
+          "sku": "DEMO-004-M",
+          "size": "M",
+          "color": "Rosa",
+          "stock": 0
+        },
+        {
+          "id": "p004-l",
+          "sku": "DEMO-004-L",
+          "size": "L",
+          "color": "Rosa",
+          "stock": 1
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p005",
+      "slug": "camisas-p005",
+      "name": "Camisa Olivia (demo)",
+      "brandId": "desiderata",
+      "categoryId": "camisas",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 53500,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p005-s",
+          "sku": "DEMO-005-S",
+          "size": "S",
+          "color": "Crudo",
+          "stock": 0
+        },
+        {
+          "id": "p005-m",
+          "sku": "DEMO-005-M",
+          "size": "M",
+          "color": "Crudo",
+          "stock": 1
+        },
+        {
+          "id": "p005-l",
+          "sku": "DEMO-005-L",
+          "size": "L",
+          "color": "Crudo",
+          "stock": 2
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p006",
+      "slug": "pantalones-p006",
+      "name": "Pantalone Roma (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "pantalones",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 57200,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p006-s",
+          "sku": "DEMO-006-S",
+          "size": "S",
+          "color": "Negro",
+          "stock": 1
+        },
+        {
+          "id": "p006-m",
+          "sku": "DEMO-006-M",
+          "size": "M",
+          "color": "Negro",
+          "stock": 2
+        },
+        {
+          "id": "p006-l",
+          "sku": "DEMO-006-L",
+          "size": "L",
+          "color": "Negro",
+          "stock": 3
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p007",
+      "slug": "pantalones-p007",
+      "name": "Pantalone Siena (demo)",
+      "brandId": "desiderata",
+      "categoryId": "pantalones",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 60900,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p007-s",
+          "sku": "DEMO-007-S",
+          "size": "S",
+          "color": "Coral",
+          "stock": 2
+        },
+        {
+          "id": "p007-m",
+          "sku": "DEMO-007-M",
+          "size": "M",
+          "color": "Coral",
+          "stock": 3
+        },
+        {
+          "id": "p007-l",
+          "sku": "DEMO-007-L",
+          "size": "L",
+          "color": "Coral",
+          "stock": 4
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p008",
+      "slug": "pantalones-p008",
+      "name": "Pantalone Mora (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "pantalones",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 64600,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p008-s",
+          "sku": "DEMO-008-S",
+          "size": "S",
+          "color": "Azul",
+          "stock": 3
+        },
+        {
+          "id": "p008-m",
+          "sku": "DEMO-008-M",
+          "size": "M",
+          "color": "Azul",
+          "stock": 4
+        },
+        {
+          "id": "p008-l",
+          "sku": "DEMO-008-L",
+          "size": "L",
+          "color": "Azul",
+          "stock": 0
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p009",
+      "slug": "pantalones-p009",
+      "name": "Pantalone Luna (demo)",
+      "brandId": "desiderata",
+      "categoryId": "pantalones",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 68300,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p009-s",
+          "sku": "DEMO-009-S",
+          "size": "S",
+          "color": "Rosa",
+          "stock": 4
+        },
+        {
+          "id": "p009-m",
+          "sku": "DEMO-009-M",
+          "size": "M",
+          "color": "Rosa",
+          "stock": 0
+        },
+        {
+          "id": "p009-l",
+          "sku": "DEMO-009-L",
+          "size": "L",
+          "color": "Rosa",
+          "stock": 1
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p010",
+      "slug": "pantalones-p010",
+      "name": "Pantalone Cala (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "pantalones",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 72000,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p010-s",
+          "sku": "DEMO-010-S",
+          "size": "S",
+          "color": "Crudo",
+          "stock": 0
+        },
+        {
+          "id": "p010-m",
+          "sku": "DEMO-010-M",
+          "size": "M",
+          "color": "Crudo",
+          "stock": 1
+        },
+        {
+          "id": "p010-l",
+          "sku": "DEMO-010-L",
+          "size": "L",
+          "color": "Crudo",
+          "stock": 2
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p011",
+      "slug": "vestidos-p011",
+      "name": "Vestido Aurora (demo)",
+      "brandId": "desiderata",
+      "categoryId": "vestidos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 75700,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p011-s",
+          "sku": "DEMO-011-S",
+          "size": "S",
+          "color": "Negro",
+          "stock": 1
+        },
+        {
+          "id": "p011-m",
+          "sku": "DEMO-011-M",
+          "size": "M",
+          "color": "Negro",
+          "stock": 2
+        },
+        {
+          "id": "p011-l",
+          "sku": "DEMO-011-L",
+          "size": "L",
+          "color": "Negro",
+          "stock": 3
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p012",
+      "slug": "vestidos-p012",
+      "name": "Vestido Violeta (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "vestidos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 79400,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p012-s",
+          "sku": "DEMO-012-S",
+          "size": "S",
+          "color": "Coral",
+          "stock": 2
+        },
+        {
+          "id": "p012-m",
+          "sku": "DEMO-012-M",
+          "size": "M",
+          "color": "Coral",
+          "stock": 3
+        },
+        {
+          "id": "p012-l",
+          "sku": "DEMO-012-L",
+          "size": "L",
+          "color": "Coral",
+          "stock": 4
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p013",
+      "slug": "vestidos-p013",
+      "name": "Vestido Dalia (demo)",
+      "brandId": "desiderata",
+      "categoryId": "vestidos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 83100,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p013-s",
+          "sku": "DEMO-013-S",
+          "size": "S",
+          "color": "Azul",
+          "stock": 3
+        },
+        {
+          "id": "p013-m",
+          "sku": "DEMO-013-M",
+          "size": "M",
+          "color": "Azul",
+          "stock": 4
+        },
+        {
+          "id": "p013-l",
+          "sku": "DEMO-013-L",
+          "size": "L",
+          "color": "Azul",
+          "stock": 0
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p014",
+      "slug": "vestidos-p014",
+      "name": "Vestido Clara (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "vestidos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 86800,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p014-s",
+          "sku": "DEMO-014-S",
+          "size": "S",
+          "color": "Rosa",
+          "stock": 4
+        },
+        {
+          "id": "p014-m",
+          "sku": "DEMO-014-M",
+          "size": "M",
+          "color": "Rosa",
+          "stock": 0
+        },
+        {
+          "id": "p014-l",
+          "sku": "DEMO-014-L",
+          "size": "L",
+          "color": "Rosa",
+          "stock": 1
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p015",
+      "slug": "vestidos-p015",
+      "name": "Vestido Amelia (demo)",
+      "brandId": "desiderata",
+      "categoryId": "vestidos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 90500,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p015-s",
+          "sku": "DEMO-015-S",
+          "size": "S",
+          "color": "Crudo",
+          "stock": 0
+        },
+        {
+          "id": "p015-m",
+          "sku": "DEMO-015-M",
+          "size": "M",
+          "color": "Crudo",
+          "stock": 1
+        },
+        {
+          "id": "p015-l",
+          "sku": "DEMO-015-L",
+          "size": "L",
+          "color": "Crudo",
+          "stock": 2
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p016",
+      "slug": "remeras-p016",
+      "name": "Remera Sol (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "remeras",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 94200,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p016-s",
+          "sku": "DEMO-016-S",
+          "size": "S",
+          "color": "Negro",
+          "stock": 1
+        },
+        {
+          "id": "p016-m",
+          "sku": "DEMO-016-M",
+          "size": "M",
+          "color": "Negro",
+          "stock": 2
+        },
+        {
+          "id": "p016-l",
+          "sku": "DEMO-016-L",
+          "size": "L",
+          "color": "Negro",
+          "stock": 3
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p017",
+      "slug": "remeras-p017",
+      "name": "Remera Nube (demo)",
+      "brandId": "desiderata",
+      "categoryId": "remeras",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 97900,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p017-s",
+          "sku": "DEMO-017-S",
+          "size": "S",
+          "color": "Coral",
+          "stock": 2
+        },
+        {
+          "id": "p017-m",
+          "sku": "DEMO-017-M",
+          "size": "M",
+          "color": "Coral",
+          "stock": 3
+        },
+        {
+          "id": "p017-l",
+          "sku": "DEMO-017-L",
+          "size": "L",
+          "color": "Coral",
+          "stock": 4
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p018",
+      "slug": "remeras-p018",
+      "name": "Remera Rosa (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "remeras",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 101600,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p018-s",
+          "sku": "DEMO-018-S",
+          "size": "S",
+          "color": "Azul",
+          "stock": 3
+        },
+        {
+          "id": "p018-m",
+          "sku": "DEMO-018-M",
+          "size": "M",
+          "color": "Azul",
+          "stock": 4
+        },
+        {
+          "id": "p018-l",
+          "sku": "DEMO-018-L",
+          "size": "L",
+          "color": "Azul",
+          "stock": 0
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p019",
+      "slug": "remeras-p019",
+      "name": "Remera Arena (demo)",
+      "brandId": "desiderata",
+      "categoryId": "remeras",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 105300,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p019-s",
+          "sku": "DEMO-019-S",
+          "size": "S",
+          "color": "Rosa",
+          "stock": 4
+        },
+        {
+          "id": "p019-m",
+          "sku": "DEMO-019-M",
+          "size": "M",
+          "color": "Rosa",
+          "stock": 0
+        },
+        {
+          "id": "p019-l",
+          "sku": "DEMO-019-L",
+          "size": "L",
+          "color": "Rosa",
+          "stock": 1
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p020",
+      "slug": "remeras-p020",
+      "name": "Remera Malva (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "remeras",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 109000,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p020-s",
+          "sku": "DEMO-020-S",
+          "size": "S",
+          "color": "Crudo",
+          "stock": 0
+        },
+        {
+          "id": "p020-m",
+          "sku": "DEMO-020-M",
+          "size": "M",
+          "color": "Crudo",
+          "stock": 1
+        },
+        {
+          "id": "p020-l",
+          "sku": "DEMO-020-L",
+          "size": "L",
+          "color": "Crudo",
+          "stock": 2
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p021",
+      "slug": "abrigos-p021",
+      "name": "Abrigo Nina (demo)",
+      "brandId": "desiderata",
+      "categoryId": "abrigos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 112700,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p021-s",
+          "sku": "DEMO-021-S",
+          "size": "S",
+          "color": "Negro",
+          "stock": 1
+        },
+        {
+          "id": "p021-m",
+          "sku": "DEMO-021-M",
+          "size": "M",
+          "color": "Negro",
+          "stock": 2
+        },
+        {
+          "id": "p021-l",
+          "sku": "DEMO-021-L",
+          "size": "L",
+          "color": "Negro",
+          "stock": 3
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p022",
+      "slug": "abrigos-p022",
+      "name": "Abrigo Ámbar (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "abrigos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 116400,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p022-s",
+          "sku": "DEMO-022-S",
+          "size": "S",
+          "color": "Coral",
+          "stock": 2
+        },
+        {
+          "id": "p022-m",
+          "sku": "DEMO-022-M",
+          "size": "M",
+          "color": "Coral",
+          "stock": 3
+        },
+        {
+          "id": "p022-l",
+          "sku": "DEMO-022-L",
+          "size": "L",
+          "color": "Coral",
+          "stock": 4
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p023",
+      "slug": "abrigos-p023",
+      "name": "Abrigo Otoño (demo)",
+      "brandId": "desiderata",
+      "categoryId": "abrigos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 120100,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p023-s",
+          "sku": "DEMO-023-S",
+          "size": "S",
+          "color": "Azul",
+          "stock": 3
+        },
+        {
+          "id": "p023-m",
+          "sku": "DEMO-023-M",
+          "size": "M",
+          "color": "Azul",
+          "stock": 4
+        },
+        {
+          "id": "p023-l",
+          "sku": "DEMO-023-L",
+          "size": "L",
+          "color": "Azul",
+          "stock": 0
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p024",
+      "slug": "abrigos-p024",
+      "name": "Abrigo Lola (demo)",
+      "brandId": "las-pepas",
+      "categoryId": "abrigos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 123800,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p024-s",
+          "sku": "DEMO-024-S",
+          "size": "S",
+          "color": "Rosa",
+          "stock": 4
+        },
+        {
+          "id": "p024-m",
+          "sku": "DEMO-024-M",
+          "size": "M",
+          "color": "Rosa",
+          "stock": 0
+        },
+        {
+          "id": "p024-l",
+          "sku": "DEMO-024-L",
+          "size": "L",
+          "color": "Rosa",
+          "stock": 1
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    },
+    {
+      "id": "p025",
+      "slug": "abrigos-p025",
+      "name": "Abrigo Cielo (demo)",
+      "brandId": "desiderata",
+      "categoryId": "abrigos",
+      "description": "Prenda ficticia para probar el catálogo; composición y medidas pendientes.",
+      "priceARS": 127500,
+      "images": [
+        {
+          "src": "assets/placeholders/prenda.svg",
+          "alt": "Marcador de imagen de prenda",
+          "isPlaceholder": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "p025-s",
+          "sku": "DEMO-025-S",
+          "size": "S",
+          "color": "Crudo",
+          "stock": 0
+        },
+        {
+          "id": "p025-m",
+          "sku": "DEMO-025-M",
+          "size": "M",
+          "color": "Crudo",
+          "stock": 1
+        },
+        {
+          "id": "p025-l",
+          "sku": "DEMO-025-L",
+          "size": "L",
+          "color": "Crudo",
+          "stock": 2
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "isDemo": true
+    }
+  ]
+}
